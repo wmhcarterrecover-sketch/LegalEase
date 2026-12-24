@@ -1,0 +1,6 @@
+{
+  "name": "Casefolio",
+  "description": "Document an interaction in a structured portfolio, decide your next step, and find specialized local attorneys when you intend to contest or pursue it.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
